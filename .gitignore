@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+venv/
+ENV/
+
+# Secrets & Keys (CRITICAL)
+.env
+config/google_creds.json
+config/google_creds.json.json
+
+# Local Database & Scraper Cache
+data/*.xlsx
+data/*.json
+data/raw_jobs/
+.pytest_cache/
+
+# IDE / Editor Settings
+.vscode/
+.idea/
+*.swp
+*.pcap
+
+# Streamlit
+.streamlit/

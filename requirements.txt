@@ -1,0 +1,33 @@
+# Core agent & LLM
+crewai>=0.28.0
+openai>=1.30.0
+
+# Scraping
+playwright>=1.44.0
+playwright-stealth>=1.0.6
+beautifulsoup4>=4.12.0
+python-jobspy>=0.1.0
+requests>=2.31.0
+
+# Qdrant vector memory
+qdrant-client>=1.9.0
+sentence-transformers>=2.7.0
+
+# Schema & validation
+pydantic>=2.7.0
+
+# Google Sheets output
+gspread>=6.0.0
+google-auth>=2.29.0
+
+# Excel output
+openpyxl>=3.1.2
+
+# Utilities
+python-dotenv>=1.0.0
+lxml>=5.2.0
+
+# UI Dashboard
+streamlit>=1.35.0
+plotly>=5.22.0
+streamlit-lottie>=0.0.4
